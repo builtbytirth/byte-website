@@ -1,32 +1,203 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090e16"><title>BYTE · A personal assistant you can check</title><link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./byte.css"><link rel="stylesheet" href="./hybrid.css"><script defer src="./model.js"></script><script defer src="./byte.js"></script><script defer src="./hybrid.js"></script></head>
-<body data-look="hybrid"><a class="skip" href="#content">Skip to dashboard</a><header class="mast"><div class="frame mastin"><a href="#overview" class="brand" aria-label="BYTE overview"><img src="./mark.svg" alt="" width="34" height="34"><b>BYTE</b></a><nav aria-label="Dashboard sections"><a href="#overview">Overview</a><a href="#milestones">Milestones</a><a href="#architecture">Architecture</a><a href="#test-bench">Test bench</a><a href="#about">About</a></nav></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090e16"><title>BYTE · Launch Control 3D</title><meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTkgMWgzMGw4IDh2MzBsLTggOEg5bC04LThWOVoiIGZpbGw9IiMxMDFhMjEiIHN0cm9rZT0iIzY3ZmZkYSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGRmZmUxIiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0ibTkgMTggMTUtOCAxNSA4LTE1IDh6IE05IDI1bDE1IDggMTUtOCBNOSAzMmwxNSA4IDE1LTgiLz48cGF0aCBkPSJNNDAgMzloNHY0aC00eiIgZmlsbD0iI2I2YTVmZiIvPjwvc3ZnPg==" type="image/svg+xml"><style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#101511;color:#f3f4e7;font:16px/1.55 'Segoe UI',Arial,sans-serif;--lime:#d4fa86;--muted:#a9b4a4;--grid:#344033;--panel:#171e18;--mono:Consolas,'Courier New',monospace}button,input,select{font:inherit}a{color:inherit;text-decoration:none}button{color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffcc86;outline-offset:4px}.frame{width:min(1232px,calc(100% - 80px));margin-inline:auto}.mast{border-bottom:1px solid var(--grid);background:#121813}.mastin{min-height:72px;display:flex;align-items:center;gap:44px}.brand{display:flex;align-items:center;gap:9px;white-space:nowrap}.brand b{font-size:20px;font-weight:800;letter-spacing:-1.5px}.brand span,.local,.topstrip,.kicker,.index,figcaption,.badge,.monodot,.rolelist button span,.benchrail,.stepnum,.evidence,.meta,.chips,.caplabel{font-family:var(--mono)}.brand span{font-size:12px;letter-spacing:.14em;color:#aab6a4}.mast nav{display:flex;gap:24px;align-self:stretch;align-items:stretch}.mast nav a{display:flex;align-items:center;color:var(--muted);font-size:14px;border-bottom:2px solid transparent;padding:1px 0 0}.mast nav a:hover,.mast nav a.active{color:var(--lime)}.mast nav a.active{border-bottom-color:var(--lime)}.local{margin-left:auto;display:flex;align-items:center;gap:8px;color:#ced9c6;font-size:12px;white-space:nowrap}.local i,.tiny-square{background:var(--lime);display:inline-block;width:7px;height:7px}.local i{border-radius:50%;box-shadow:0 0 9px #adff5440}.topstrip{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:10px;letter-spacing:.12em;color:var(--muted);margin:22px 0}.topstrip b{color:#789369;margin:0 6px}.tiny-square{width:5px;height:5px;margin:0 6px 2px 0}.hero{display:grid;grid-template-columns:1.06fr 1fr;align-items:stretch;border:1px solid #40513c;border-radius:22px;overflow:hidden;background:linear-gradient(114deg,#1d291e,#19251b 56%,#203122);position:relative}.heroText{padding:clamp(30px,4.35vw,66px);align-self:center;position:relative;z-index:1}.kicker,.index,.caplabel,.meta{font-size:11px;line-height:1.5;font-weight:600;letter-spacing:.13em;color:#b3c0a9;margin:0}.heroText .kicker,.pagehead .kicker,.index,.caplabel,.stepnum{color:var(--lime)}.line{display:inline-block;width:23px;height:2px;background:var(--lime);vertical-align:middle;margin-right:6px}.hero h1,.pagehead h1{font-size:clamp(54px,6.6vw,100px);line-height:.96;margin:21px 0;letter-spacing:-.076em;font-weight:650}.hero h1 em,.pagehead h1 em{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:var(--lime);letter-spacing:-.065em}.hero h1 em{display:block}.lead,.pagehead>p:last-child,.checkpoint p:not(.kicker),.lenses p,.roleintro,.panelcopy,.record p,.econtent{color:#b9c6b4}.lead{max-width:500px;font-size:clamp(16px,1.35vw,20px);margin:0 0 24px}.actions{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:8px;padding:10px 16px;border:1px solid #51604c;font-size:14px;font-weight:650;background:transparent}.btn.bright{background:var(--lime);color:#17200e;border-color:var(--lime)}.btn.bright:hover{background:#e4ffae}.btn.dim{background:#1a221a;color:#e6eddf}.btn.dim:hover,.textbtn:hover{border-color:var(--lime);color:var(--lime)}.drawing{min-width:0;position:relative;display:grid;place-items:center;margin:0;padding:12px 15px 34px;background-image:radial-gradient(#b6d29a2e .8px,transparent .9px);background-size:15px 15px}.drawing img{width:100%;max-height:332px;display:block}.drawing figcaption{position:absolute;bottom:15px;right:20px;color:#a8ba9c;letter-spacing:.09em;font-size:9px}.drawing figcaption span{color:var(--lime);margin-right:6px}.dashlower,.lenses,.records,.split,.benchgrid{display:grid;gap:16px}.dashlower{grid-template-columns:1.25fr 1fr;margin-top:16px}.checkpoint,.facts,.lenses a,.detailpanel,.benchpanel,.journal,.record{border:1px solid var(--grid);border-radius:16px;background:var(--panel)}.checkpoint,.facts,.detailpanel,.benchpanel,.journal{padding:clamp(20px,2.5vw,34px)}.checkpoint{background:linear-gradient(115deg,#25291e,#1d241a);border-color:#4c513a}.cap{display:flex;justify-content:space-between;gap:8px;align-items:center}.badge,.meta{font-size:10px;font-weight:650;line-height:1.4;letter-spacing:.035em}.badge{display:inline-block;border-radius:50px;padding:4px 9px;background:#253529;color:#c8e5bd;border:1px solid #40593e;white-space:nowrap}.badge.current{color:#f4d496;border-color:#655334;background:#302b1f}.badge.planned{color:#c8d7f3;border-color:#465366;background:#242d38}.badge.research{color:#ddc5e9;border-color:#604c66;background:#342939}h2,h3{font-weight:600;letter-spacing:-.045em;line-height:1.13}.checkpoint h2,.section-title h2,.detailpanel h2,.benchpanel h2{font-size:clamp(28px,3vw,44px);margin:16px 0 10px}.checkpoint p:not(.kicker){margin:0 0 15px;max-width:65ch}.textbtn{display:inline-flex;gap:12px;align-items:center;border:0;border-bottom:1px solid #708362;color:#d6ecbd;padding:0 0 2px;background:transparent;font-weight:600;font-size:14px}.facts .kicker{margin-bottom:10px}.facts button{width:100%;display:flex;gap:20px;align-items:center;background:none;border:0;text-align:left;padding:13px 0}.facts button+button{border-top:1px solid var(--grid)}.facts strong{color:var(--lime);font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:38px;min-width:66px;line-height:1}.facts b,.facts small{display:block}.facts small,.journal small{color:var(--muted);font-size:12px}.facts i,.lenses i{margin-left:auto;color:var(--lime);font-style:normal}.facts button:hover b,.lenses a:hover h3{color:var(--lime)}.section-title{margin:36px 0 16px}.section-title h2{margin:4px 0}.lenses{grid-template-columns:repeat(3,minmax(0,1fr))}.lenses a,.record{padding:22px;position:relative}.lenses h3{font-size:22px;margin:14px 0 6px}.lenses p{font-size:14px;margin:0;padding-right:12px}.lenses i{position:absolute;right:20px;top:16px}.lenses a:hover,.record:hover,.rolelist button:hover{border-color:#758d62;background:#1e291e}footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--grid);padding:18px 0 26px;margin-top:45px;color:var(--muted);font-size:12px}footer b{color:var(--lime);padding:0 4px}.pagehead{max-width:850px;padding:27px 0 24px}.pagehead h1{font-size:clamp(45px,5.6vw,78px);margin:11px 0 14px}.pagehead>p:last-child{max-width:700px;margin:0;font-size:17px}.tools{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:12px 0}.filters,.chips{display:flex;gap:6px;flex-wrap:wrap}.filters button,.rolelist button{background:#161d17;border:1px solid var(--grid);border-radius:8px}.filters button{padding:7px 12px;font-size:13px}.filters button[aria-pressed=true],.rolelist button[aria-pressed=true]{border-color:#a0c878;background:#293924;color:var(--lime)}.search{display:flex;align-items:center;gap:7px;max-width:100%;background:#171e18;border:1px solid var(--grid);border-radius:8px;padding:6px 11px}.search input{color:#eef1e6;background:none;border:0;width:210px;max-width:100%;font-size:14px;outline-offset:0}.search input::placeholder{color:#aeb8a9}#count{margin:16px 0 12px}.records{grid-template-columns:repeat(3,minmax(0,1fr))}.record{text-align:left;display:flex;flex-direction:column;align-items:stretch}.record h3{font-size:23px;margin:17px 0 8px}.record p{font-size:14px;margin:0 0 20px}.recordfoot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--grid);padding-top:10px;margin-top:auto;font:11px var(--mono);color:#bccbb4}.recordfoot i{font-style:normal;color:var(--lime)}.empty{grid-column:1/-1;padding:24px;border:1px dashed var(--grid);border-radius:10px}.split{grid-template-columns:minmax(210px,.65fr) minmax(0,1.6fr)}.rolelist{display:grid;gap:7px;align-content:start}.rolelist button{display:flex;align-items:center;gap:14px;text-align:left;padding:12px 16px}.rolelist button span{color:var(--lime);font-size:12px}.rolelist button b{margin-left:auto;font-weight:400}.detailpanel{background:linear-gradient(125deg,#243223,#171f19)}.roleintro{font-size:18px}.boundary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:23px 0}.boundary div,.sample{padding:14px;border:1px solid var(--grid);border-radius:8px;background:#141b15}.boundary p{font-size:14px;color:#c5d0be;margin:6px 0 0}.boundary .no{color:#e7c58d}.benchgrid{grid-template-columns:1.45fr .85fr}.benchrail{display:flex;gap:4px;margin:22px 0}.benchrail i{height:4px;background:#374435;flex:1}.benchrail i.on{background:var(--lime)}.benchpanel .stepnum{font-size:11px;letter-spacing:.08em}.benchpanel h2{margin-top:7px}.panelcopy{min-height:48px}.sample{font-family:var(--mono);font-size:13px;color:#d7e4cf;margin:15px 0}.benchpanel select{max-width:100%;background:#202a21;color:#f1f4e5;border:1px solid #75836c;padding:8px;border-radius:6px}.benchpanel label{display:block;font-size:14px}.benchpanel .actions{margin:18px 0 4px}.journal ol{margin:20px 0;padding:0;list-style:none;counter-reset:events}.journal li{counter-increment:events;position:relative;padding:8px 0 8px 30px;border-top:1px solid var(--grid);font-size:14px}.journal li:before{content:counter(events,decimal-leading-zero);font:10px var(--mono);color:var(--lime);position:absolute;left:0;top:14px}.monodot{color:var(--lime);font-size:9px}dialog{width:min(480px,100%);max-width:100%;height:100dvh;max-height:100dvh;padding:26px clamp(20px,3.2vw,38px);color:#eef2e4;background:#1b241c;border:0;border-left:1px solid #53664b;margin:0 0 0 auto;box-shadow:-24px 0 90px #0006;overflow-y:auto}dialog::backdrop{background:#080d08bd}.drawtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--grid);padding-bottom:17px;margin-bottom:30px}.drawtop button{border:1px solid #52614c;border-radius:8px;background:#202b20;font-size:23px;width:37px;height:37px;line-height:1}.chips{align-items:center;gap:10px;margin:8px 0 18px}.drawtitle{font-size:clamp(32px,4vw,48px);margin:0 0 12px}.drawq{font-family:Georgia,serif;color:var(--lime);font-size:20px;line-height:1.35}.dblock{border-top:1px solid var(--grid);padding-top:12px;margin-top:20px}.dblock p:not(.kicker){margin:6px 0}.econtent{font-size:15px}.dblock:last-child{margin-bottom:26px}.sr,.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.skip:focus{position:absolute;z-index:10;padding:10px;background:#121c11;color:white}[hidden]{display:none!important}@media(max-width:920px){.frame{width:calc(100% - 44px)}.mastin{gap:24px}.mast nav{gap:16px}.records{grid-template-columns:repeat(2,minmax(0,1fr))}.drawing{padding:12px 4px 30px}.local{font-size:11px}}@media(max-width:700px){.frame{width:calc(100% - 28px)}.mastin{display:grid;grid-template-columns:1fr auto;gap:0;padding-top:10px}.mast nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:8px;margin-top:6px}.mast nav a{font-size:13px;min-height:39px}.local{grid-column:2;grid-row:1}.topstrip{font-size:8px;margin:15px 0;letter-spacing:.07em}.hero,.dashlower,.split,.benchgrid{grid-template-columns:1fr}.heroText{padding:25px 23px 12px}.hero h1{font-size:clamp(49px,12.5vw,75px);margin:13px 0}.hero h1 em{display:inline}.drawing{min-height:142px;max-height:174px;margin-top:7px;padding:0 10px 12px}.drawing img{height:151px}.drawing figcaption{font-size:7px;bottom:7px;right:10px}.lead{font-size:15px;margin-bottom:16px}.btn{padding:9px 12px;font-size:13px}.dashlower,.lenses,.records,.split,.benchgrid{gap:10px}.dashlower{margin-top:10px}.lenses{grid-template-columns:1fr}.lenses a{padding:17px 20px}.lenses h3{margin:8px 0 4px}.records{grid-template-columns:1fr}.pagehead{padding:15px 0}.pagehead>p:last-child{font-size:15px}.filters{gap:4px}.filters button{padding:7px 9px}.search{width:100%}.search input{width:100%}.rolelist{grid-template-columns:1fr 1fr}.rolelist button{padding:10px;gap:7px;font-size:13px}.boundary{grid-template-columns:1fr}.journal small{display:block}footer{flex-wrap:wrap;margin-top:28px}.checkpoint,.facts,.benchpanel,.journal,.detailpanel{padding:19px}.facts button{padding:10px 0}.section-title{margin-top:23px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}.local i{border-radius:0;transform:rotate(45deg)}.local{color:var(--lime)}.hero h1{font-size:clamp(54px,6vw,91px)}.heroText{padding-right:26px}.checkpoint h2{font-size:clamp(25px,2.8vw,40px)}.facts strong{min-width:50px}.pagehead h1{font-size:clamp(43px,5.6vw,78px)}@media(max-width:700px){.hero h1{font-size:clamp(41px,11.8vw,69px)}.hero h1 em{display:block;padding-top:3px}.heroText{padding-right:23px}.facts button{gap:10px}}
+
+.aboutgrid{display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.5fr);gap:16px}.creatorcard{padding:clamp(21px,3vw,32px);background:radial-gradient(circle at 42% 46%,#2d4426,#172118 72%);border:1px solid #4d6045;border-radius:16px;display:flex;flex-direction:column;min-height:300px}.creatorinitial{display:grid;place-items:center;flex:1;min-height:164px;position:relative}.creatorinitial:before,.creatorinitial:after{content:'';position:absolute;width:120px;height:120px;border:1px solid #8daa683f;transform:rotate(45deg);border-radius:7px}.creatorinitial:after{width:105px;height:105px;border-color:#8daa685e}.creatorinitial span{font:italic 101px/.9 Georgia,serif;color:var(--lime);transform:translate(-2px,-1px);z-index:1}.creatorsig{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;border-top:1px solid #4d6045;padding-top:10px}.creatorsig strong{font-size:22px;line-height:1.2}.creatorsig span{color:var(--muted);font-size:13px}.aboutstory p:not(.kicker){color:#c4d0bf;max-width:62ch}.aboutstory .actions{margin-top:21px}.footer-notes{display:flex;align-items:center;gap:6px 15px;flex-wrap:wrap}.footer-notes a{color:#d5e8c7;text-decoration:underline;text-underline-offset:3px}.footer-notes a:hover{color:var(--lime)}
+@media(max-width:700px){.aboutgrid{grid-template-columns:1fr;gap:10px}.creatorcard{min-height:240px}.creatorinitial{min-height:145px}.creatorinitial:before{width:90px;height:90px}.creatorinitial:after{width:78px;height:78px}.creatorinitial span{font-size:76px}.footer-notes{margin-top:2px}}
+@media(max-width:380px){.mast nav{gap:5px}.mast nav a{font-size:12px}}
+.aboutgrid{align-items:start}.aboutstory h2{font-size:clamp(27px,3.25vw,43px)}.aboutchapter{border-top:1px solid var(--grid);padding-top:17px;margin-top:19px}.aboutchapter h3{font-size:clamp(20px,2.1vw,27px);margin:6px 0 8px}.aboutchapter p:not(.kicker){margin-top:8px}
+/* BYTE / Cyber revision. Original graphics; no external dependencies. */
+body{--lime:#8affdf;--muted:#a7b7c9;--grid:#2a374b;--panel:#101822;--ink:#eff8fa;--violet:#b8aaff;background:radial-gradient(ellipse 1000px 650px at 83% -290px,#202054 0,transparent 83%),#090e16;color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline-color:#f9d092}
+.mast{position:sticky;top:0;z-index:4;background:#090e16f2;backdrop-filter:blur(12px);border-color:#314053}.mastin{min-height:68px;gap:42px}.brand{gap:9px}.brand b{font-size:21px;letter-spacing:.14em}.brand img{width:32px;height:32px}
+.mast nav{gap:26px}.mast nav a{font:650 12px var(--mono);text-transform:uppercase;letter-spacing:.055em;color:#aab9ca}.mast nav a.active{color:var(--lime);box-shadow:inset 0 -6px 17px -14px #8affdf}.local{border:1px solid #314b51;border-radius:5px;padding:6px 9px;letter-spacing:.1em;text-transform:uppercase;font-size:10px}.local i,.tiny-square{background:var(--lime);box-shadow:0 0 8px #72ffd78c}
+.topstrip{margin:19px 0 12px;color:#b3bdcb}.topstrip b{color:#9e8bfb}.kicker,.index,.caplabel,.meta{color:#aabbd1}.heroText .kicker,.pagehead .kicker,.index,.caplabel,.stepnum{color:var(--lime)}.line{width:21px;background:var(--lime);box-shadow:0 0 15px #72ffd77a}
+.hero{grid-template-columns:.96fr 1.04fr;min-height:480px;border:1px solid #3f5364;border-radius:11px;background:radial-gradient(ellipse at 76% 50%,#142934 0%,#0f1727 42%,#0c121c 70%);isolation:isolate}.hero:before,.hero:after{content:'';position:absolute;z-index:2;pointer-events:none;width:37px;height:30px;border-color:#8affdf;border-style:solid}.hero:before{top:8px;left:8px;border-width:1px 0 0 1px}.hero:after{bottom:8px;right:8px;border-width:0 1px 1px 0}.heroText{padding:45px 8px 47px clamp(34px,5.4vw,74px)}
+.hero h1{font:650 clamp(30px,4vw,52px)/1 'Segoe UI',Arial,sans-serif;letter-spacing:-.05em;color:#f0f6fe;margin:22px 0 20px}.hero h1 em,.pagehead h1 em{font:inherit;font-style:normal;font-weight:750;letter-spacing:-.065em;color:var(--lime)}.hero h1 em{display:block;font-size:clamp(79px,10.25vw,153px);line-height:.86;letter-spacing:-.09em;padding:4px 10px 8px 0;margin-top:3px;text-shadow:0 0 45px #39edc45a}.lead{max-width:495px;margin-bottom:23px;color:#bccbd9}.btn{border-radius:5px;transition:border-color .14s,background .14s,box-shadow .14s,color .14s;padding:11px 15px}.btn.bright{color:#081714;background:#8affdf;box-shadow:0 0 20px #50fbd72c}.btn.bright:hover{background:#b5ffec;box-shadow:0 0 23px #62ffe753}.btn.dim{color:#eef7fa;background:#0e1723;border-color:#4b6175}.btn.dim:hover{color:var(--lime);border-color:#7cd7c9}
+.drawing{position:relative;background:repeating-linear-gradient(0deg,transparent 0px,transparent 4px,#a5ddff0a 5px,#a5ddff0a 6px),linear-gradient(90deg,transparent,#334f6917);padding:5px 14px 31px}.drawing img{width:100%;max-height:390px;filter:drop-shadow(0 0 21px #44ffe025);z-index:1}.drawing figcaption{color:#a1b5cc;right:22px;bottom:14px}.drawing figcaption span{color:#9df2e1}.drawing:before{position:absolute;content:'';width:84%;height:1px;background:linear-gradient(90deg,transparent,#5cffcd45,transparent);z-index:0;left:9%;top:19%;animation:scan 10s ease-in-out infinite}@keyframes scan{0%,100%{top:19%;opacity:.4}50%{top:82%;opacity:.78}}
+.dashlower,.lenses,.records,.split,.benchgrid{gap:13px}.checkpoint,.facts,.lenses a,.detailpanel,.benchpanel,.journal,.record,.creatorcard{border-radius:8px;border-color:#37445b;background:linear-gradient(140deg,#151e31,#101822 64%);box-shadow:inset 0 1px 0 #c3ddff09}.checkpoint{border-color:#63605a;background:linear-gradient(135deg,#201f31,#101723 68%)}.facts{background:linear-gradient(135deg,#152b35,#101822 66%)}.checkpoint h2,.facts b,.lenses h3,.record h3,.detailpanel h2{color:#eff8fa}.checkpoint p:not(.kicker),.pagehead>p:last-child,.lenses p,.record p,.roleintro,.panelcopy,.econtent,.aboutstory p:not(.kicker){color:#bbc9dc}.badge{border-radius:4px;color:#adffe9;border-color:#325a55;background:#173134}.badge.current{color:#ffe1a4;border-color:#745f45;background:#302b2f}.badge.planned{color:#d5e7ff;border-color:#4a5e85;background:#1e2944}.badge.research{color:#e6d4ff;border-color:#675684;background:#2d2647}.textbtn{color:#9ff9df;border-color:#518c84}.facts strong{font:600 30px/1 var(--mono);letter-spacing:-.08em;color:var(--lime);min-width:49px}.facts small,.journal small{color:#9aacbf}.lenses a:hover,.record:hover,.rolelist button:hover{border-color:#61c2b6;background:#152933}.facts button:hover b,.lenses a:hover h3,.record:hover h3{color:var(--lime)}
+.pagehead{max-width:none;background:radial-gradient(ellipse 520px 155px at 10% 110%,#183c49 0,transparent 89%);border-bottom:1px solid var(--grid);margin-bottom:19px;padding:30px 22px 27px}.pagehead h1{font-size:clamp(42px,6vw,82px);letter-spacing:-.075em}.search,.filters button,.rolelist button,.sample,.boundary div{border-color:#3b4f65;background:#0f1723}.search input::placeholder{color:#aab7ca}.filters button[aria-pressed=true],.rolelist button[aria-pressed=true]{color:#a7ffeb;border-color:#60c7ba;background:#17343c}.recordfoot{color:#a7b9cb}.benchrail i{background:#35435b}.benchrail i.on{background:#8affdf;box-shadow:0 0 11px #6df5d850}.benchpanel select{background:#101c2c;border-color:#7186a2}.sample{color:#aefdea}dialog{color:#eff8fa;background:#101a2a;border-left-color:#58827e}dialog::backdrop{background:#02050ecf}.drawtop button{background:#142136;border-color:#526d86}.drawq{font-style:normal;font-family:inherit}.footer-notes a{color:#99f1d9}
+.abouthead{background:radial-gradient(ellipse 620px 210px at 10% 96%,#25234a,transparent 85%)}.aboutgrid{grid-template-columns:minmax(224px,.85fr) minmax(0,1.5fr);gap:17px;align-items:start}.creatorcard{min-height:360px;background:radial-gradient(ellipse at 56% 64%,#293962 2%,#17243c 47%,#101528 88%);border-color:#4c587d;position:relative;overflow:hidden}.creatorcard .kicker,.creatorcard .creatorsig{position:relative;z-index:1}.creatorinitial{min-height:226px;isolation:isolate;background:repeating-linear-gradient(0deg,transparent 0 5px,#b4c7ff12 5px 6px);margin:17px 0 15px;border:1px solid #6773a667;border-radius:5px}.creatorinitial:before{width:143px;height:143px;border-radius:6px;border-color:#a9a0ff8c;box-shadow:0 0 35px #7c68ff38,inset 0 0 34px #80f9ee24}.creatorinitial:after{width:121px;height:121px;border-color:#83e9e37c;border-style:dashed}.creatorinitial span{font:bold 118px/.95 Consolas,monospace;letter-spacing:-.12em;color:#e6e1ff;text-shadow:0 0 40px #a492ffac,0 0 10px #bdc8ff99;transform:translate(-7px,0)}.creatorsig{border-top-color:#5d6d92}.creatorsig strong{color:#e3ddff}.aboutchapter{border-color:#4c4f6b}.aboutchapter h3{color:#e5dfff}.aboutstory .kicker{color:#bdadff}
+@media(max-width:920px){.mastin{gap:26px}.mast nav{gap:14px}.hero{min-height:420px}.heroText{padding-left:33px}.drawing{padding-inline:3px}}
+@media(max-width:700px){.mastin{gap:0;min-height:0}.mast nav{gap:7px}.mast nav a{min-height:39px;font-size:11px;letter-spacing:.005em;text-transform:none}.mast nav a.active{border-bottom-color:var(--lime)}.local{font-size:8px;padding:4px 6px;letter-spacing:.04em}.brand img{width:29px;height:29px}.brand b{font-size:18px}.hero{grid-template-columns:1fr;min-height:0}.heroText{padding:25px 20px 5px}.hero h1{font-size:32px;margin:14px 0 9px}.hero h1 em{font-size:clamp(70px,17vw,103px);padding-top:4px}.hero .lead{margin-bottom:13px}.hero .btn{padding:8px 10px;font-size:12px}.drawing{max-height:none;min-height:180px;margin-top:1px;padding:0 12px 14px}.drawing img{height:184px}.drawing figcaption{bottom:9px;right:17px}.hero:before,.hero:after{width:21px;height:17px}.pagehead{padding:13px 9px 15px;margin-bottom:11px}.pagehead h1{font-size:clamp(38px,10.4vw,60px)}.dashlower,.lenses,.records,.split,.benchgrid,.aboutgrid{gap:10px}.aboutgrid{grid-template-columns:1fr}.creatorcard{min-height:256px}.creatorinitial{min-height:141px;margin:9px 0}.creatorinitial:before{width:91px;height:91px}.creatorinitial:after{width:76px;height:76px}.creatorinitial span{font-size:74px;transform:translate(-4px,0)}}
+@media(prefers-reduced-motion:no-preference){[data-view]:not([hidden]){animation:appear .19s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}}
+@media(prefers-reduced-motion:reduce){.drawing:before,[data-view]{animation:none!important}.btn{transition:none}}
+
+/* BYTE / Clarity refinements: one demo action, compact status, task path */
+.hero .actions{align-items:center;gap:13px}.hero .quiet{padding-inline:4px;color:#b7c8da;border-color:transparent;background:transparent;box-shadow:none;font-size:13px}.hero .quiet:hover{color:var(--lime);background:transparent;text-decoration:underline;text-underline-offset:4px}
+.progresspanel,.flowmap{border:1px solid #3d5569;border-radius:8px;background:radial-gradient(ellipse at 95% -40%,#28365c,transparent 68%),#111b2a;padding:clamp(20px,2.7vw,32px);box-shadow:inset 0 1px 0 #d5eeff0d}.progresspanel{margin-top:13px}.progresshead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:17px}.progresshead h2,.flowhead h2{margin:6px 0 0;font-size:clamp(25px,3vw,36px)}.snapshotbadge{color:#cce1ff;background:#1b2a44;border-color:#4c6081}.progressgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.progressitem{--step-color:#8affdf;min-width:0;border-top:2px solid #79e9d4;padding:14px 18px 0 0;display:flex;flex-direction:column;align-items:flex-start}.progressitem.current{--step-color:#ffe0a5;border-top-color:#d2a66e}.progressitem.upcoming{--step-color:#d3c6ff;border-top-color:#a899e8}.progressitem+.progressitem{padding-left:17px;border-left:1px solid #334357}.progresslabel{color:var(--step-color);font:600 12px/1.4 var(--mono);letter-spacing:.065em;text-transform:uppercase;margin:0}.progresslabel span{opacity:.73;padding-right:4px}.progressitem h3{font-size:clamp(19px,2.05vw,25px);line-height:1.18;margin:8px 0 3px}.progressitem p:not(.progresslabel){color:#bbc9dc;font-size:14px;margin:3px 0 11px}.progressitem .textbtn,.progressactions{margin-top:auto}.progressactions{display:flex;gap:8px 12px;flex-wrap:wrap}.progressactions .textbtn{margin-top:0}.progressitem .textbtn{font-size:13px}
+.architecturegrid{grid-template-columns:minmax(480px,1.16fr) minmax(0,.84fr);gap:14px;align-items:start}.flowmap{background:radial-gradient(ellipse at 58% 37%,#193442,transparent 77%),repeating-linear-gradient(90deg,#7dfce607 0,#7dfce607 1px,transparent 1px,transparent 18px),#101a28}.flowhead h2{margin-bottom:7px}.flowhead>p:last-child{font-size:14px;color:#bbc9dc;margin:0 0 20px}.architecturegrid #roleList{--flow-link:#518d93;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}.architecturegrid #roleList button{display:grid;min-width:0;grid-template-rows:auto auto;grid-template-columns:minmax(0,1fr);position:relative;align-content:start;justify-items:start;gap:6px;padding:9px 7px 11px;border:1px solid #3e6575;border-radius:7px;background:#111d2c;min-height:82px}.architecturegrid #roleList button[aria-pressed=true]{background:#1b3a42;border-color:#82eacb;box-shadow:0 0 17px #62e8c52c}.architecturegrid #roleList button:hover{background:#21414d}.architecturegrid #roleList button:not(:nth-last-child(-n+2)):after{content:'';position:absolute;width:10px;height:1px;top:23px;left:100%;background:linear-gradient(90deg,#77d7ce,#508f98);pointer-events:none}.architecturegrid #roleList button:nth-child(5):after{content:'';height:17px;width:1px;position:absolute;top:100%;right:18px;background:linear-gradient(#79bcba,transparent);pointer-events:none}.architecturegrid #roleList button:last-child{grid-column:1/-1;min-height:0;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto;align-items:center;justify-items:start;gap:10px;padding:8px 10px;border-style:dashed}.architecturegrid #roleList button:last-child .node-main{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.architecturegrid #roleList button:last-child b{display:block;color:#9cd1e5}.architecturegrid #roleList .node-number{font:600 11px/1 var(--mono);color:#8affdf;background:#223749;border-radius:4px;padding:4px 5px}.architecturegrid #roleList .node-main{font:inherit;display:block;color:#ecf8fc;line-height:1.15;min-width:0}.architecturegrid #roleList strong,.architecturegrid #roleList small{display:block;white-space:normal}.architecturegrid #roleList strong{font-size:13px;font-weight:650}.architecturegrid #roleList small{font:12px/1.2 'Segoe UI',Arial,sans-serif;color:#bdcadd;margin-top:3px}.architecturegrid #roleList b{display:none}
+@media(max-width:1000px){.architecturegrid{grid-template-columns:1fr}.architecturegrid #roleList button{padding-left:12px}.architecturegrid #roleList strong{font-size:14px}}
+@media(max-width:680px){.progressgrid{grid-template-columns:1fr;gap:11px}.progressitem,.progressitem+.progressitem{border-top:0;border-left:2px solid var(--step-color);padding:6px 0 6px 11px}.progresshead{margin-bottom:12px}.progressitem h3{font-size:20px}.progressitem p:not(.progresslabel){margin-bottom:6px}.progressitem .textbtn{font-size:12px}}
+@media(max-width:560px){.architecturegrid #roleList{grid-template-columns:1fr;gap:8px}.architecturegrid #roleList button,.architecturegrid #roleList button:last-child{grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto;align-items:center;gap:12px;min-height:0;padding:8px 10px}.architecturegrid #roleList button:not(:last-child):after{width:1px;height:8px;top:100%;left:22px;background:#639c9c}.architecturegrid #roleList button:last-child{margin-top:4px}.architecturegrid #roleList button:last-child .node-main{display:block}.architecturegrid #roleList .node-main{display:flex;align-items:baseline;gap:8px}.architecturegrid #roleList .node-main small{margin:0}.architecturegrid #roleList button:not(:last-child) b{display:block;color:#9ce7da}.architecturegrid #roleList button:last-child:after{display:none}}
+
+.flowbar{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.flowbar .badge{white-space:normal;max-width:40%;text-align:right}
+
+/* BYTE 06 / Launch Control. Scoped to the sixth look only. */
+body[data-look=hybrid]{--lime:#94ffe4;--violet:#d4b6ff;--grid:#394862;--panel:#121b2c;--muted:#b4c3dc;--ink:#f3f6ff;background:radial-gradient(ellipse 850px 680px at 70% -220px,#30204e 0,transparent 85%),#0a101c;color:var(--ink)}
+[data-look=hybrid] .mast{background:#0c121fef;border-color:#3f4d66}
+[data-look=hybrid] .mast nav a.active{border-color:var(--lime);box-shadow:inset 0 -7px 16px -14px #98ffe3}
+[data-look=hybrid] .launch-deck{isolation:isolate;border:1px solid #495975;border-radius:11px;overflow:hidden;background:linear-gradient(138deg,#12192c,#0f182a 48%,#151b31);box-shadow:0 12px 58px #03071173}
+[data-look=hybrid] .hero{grid-template-columns:1.04fr .96fr;min-height:414px;position:relative;isolation:isolate;gap:0;border:0;border-radius:0;background:radial-gradient(ellipse at 78% 41%,#393063 0%,#30294e 17%,#1a2237 42%,#121a2b 67%,#0d1724 100%)}
+[data-look=hybrid] .hero::before,[data-look=hybrid] .hero::after{display:none}
+[data-look=hybrid] .heroText{padding:36px 10px 31px clamp(25px,4.2vw,61px);align-self:center}
+[data-look=hybrid] .heroText .kicker .line{background:#a6ffe6;box-shadow:0 0 15px #72ffd770}
+[data-look=hybrid] .hero h1{font:650 clamp(27px,3.5vw,49px)/1 'Segoe UI',Arial,sans-serif;margin:15px 0;letter-spacing:-.057em}
+[data-look=hybrid] .hero h1 em{display:block;font:790 clamp(83px,11vw,152px)/.85 'Segoe UI',Arial,sans-serif;letter-spacing:-.087em;color:#b4ffe9;text-shadow:0 0 44px #7cfbe868,0 0 79px #a678ed53;margin:3px 0 0;padding:0 8px 6px 0}
+[data-look=hybrid] .hero .lead{color:#d0dbec;max-width:49ch;margin:12px 0 19px}
+[data-look=hybrid] .btn.bright{background:#a0ffe4;color:#102824;border-color:#a0ffe4;box-shadow:0 0 24px #64fbd743;border-radius:7px}
+[data-look=hybrid] .btn.bright:hover{background:#caffef;color:#102824}
+[data-look=hybrid] .hero .quiet{color:#e2d7f3}
+[data-look=hybrid] .drawing{justify-items:end;padding:6px 14px 28px 2px;background:repeating-linear-gradient(0deg,transparent 0 5px,#d0d2ff0b 5px 6px);isolation:isolate}
+[data-look=hybrid] .drawing::before{display:none}
+[data-look=hybrid] .drawing img{width:100%;max-height:380px;filter:drop-shadow(0 0 18px #8ef7da24);animation:launch-signal 9s ease-in-out infinite}
+[data-look=hybrid] .drawing figcaption{color:#c8cfe7;right:16px;bottom:10px}
+@keyframes launch-signal{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+[data-look=hybrid] .progresspanel{margin:0;border:0;border-top:1px solid #5b6684;border-radius:0;background:linear-gradient(145deg,#192238,#131c2f 45%,#172039);padding:20px clamp(17px,3.5vw,48px) 23px;box-shadow:inset 0 1px #d2dbff14}
+[data-look=hybrid] .progresshead{margin-bottom:11px;align-items:center}
+[data-look=hybrid] .progresshead h2{font-size:clamp(23px,2.7vw,34px);margin-top:4px}
+[data-look=hybrid] .progressitem{padding-top:10px;padding-right:11px}
+[data-look=hybrid] .progressitem h3{font-size:clamp(16px,1.9vw,24px)}
+[data-look=hybrid] .progressitem p:not(.progresslabel){font-size:13px}
+[data-look=hybrid] .progressitem.upcoming{--step-color:#d6bcff;border-top-color:#ae91e1}
+[data-look=hybrid] .section-title{margin-top:23px}
+[data-look=hybrid] .lenses a,[data-look=hybrid] .flowmap,[data-look=hybrid] .detailpanel,[data-look=hybrid] .benchpanel,[data-look=hybrid] .journal,[data-look=hybrid] .record,[data-look=hybrid] .creatorcard{border-color:#4d5d79;background:linear-gradient(140deg,#1b263e,#121b2e 72%);border-radius:8px}
+[data-look=hybrid] .lenses a:hover,[data-look=hybrid] .record:hover{background:#22394b;border-color:#85decf}
+[data-look=hybrid] .pagehead{background:radial-gradient(ellipse 650px 200px at 11% 110%,#2d3c52,transparent 88%);border-color:#4d5c75}
+[data-look=hybrid] .benchrail i.on{background:#a0ffe4}
+[data-look=hybrid] .abouthead{background:radial-gradient(ellipse 575px 185px at 12% 106%,#382d55,transparent 85%)}
+[data-look=hybrid] .creatorcard{background:radial-gradient(ellipse at 56% 64%,#334168 0,#1d2b48 45%,#1b203c 88%)}
+[data-look=hybrid] .architecturegrid #roleList button[aria-pressed=true]{background:#234349;border-color:#a0ffe4}
+@media(max-width:760px){[data-look=hybrid] .hero{grid-template-columns:1fr;min-height:0}[data-look=hybrid] .heroText{padding:22px 16px 5px}[data-look=hybrid] .hero h1{margin:10px 0 8px;font-size:29px}[data-look=hybrid] .hero h1 em{font-size:clamp(75px,18.5vw,105px)}[data-look=hybrid] .hero .lead{margin:8px 0 12px}[data-look=hybrid] .drawing{justify-items:center;max-height:none;min-height:172px;padding:0 6px 14px;margin:0}[data-look=hybrid] .drawing img{height:180px}[data-look=hybrid] .drawing figcaption{font-size:7px;bottom:5px;right:9px}[data-look=hybrid] .progresspanel{padding:15px 14px 16px}[data-look=hybrid] .progressitem{padding:3px 0 5px 10px}}
+@media(prefers-reduced-motion:reduce){[data-look=hybrid] .drawing img{animation:none!important}}
+
+
+/* The hybrid's first-screen interactive signal core. */
+[data-look=hybrid] .hero{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);min-height:429px}
+[data-look=hybrid] .heroText{padding-right:16px}
+.hero-console{--signal:#9affdc;--signal-soft:#17433d;z-index:2;min-width:0;align-self:center;position:relative;isolation:isolate;margin:16px 22px 16px 0;padding:16px 17px 13px;background:radial-gradient(ellipse at 100% 0,#382b55 0,transparent 65%),#111b30;border:1px solid #536b89;border-radius:9px;box-shadow:0 10px 25px #04081566;scroll-margin-top:84px}
+.hero-console[data-outcome=denied]{--signal:#ffdb92;--signal-soft:#583e24}
+.hero-console[data-outcome=mismatch]{--signal:#ffb3c1;--signal-soft:#492f49}
+.hero-console[data-outcome=running]{--signal:#c9baff;--signal-soft:#42345c}
+.hero-console-head,.hero-readout-top,.hero-assisted{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.hero-console-head .kicker{font-size:9px;color:#baafd5;letter-spacing:.135em}
+.hero-console-head h2{font-size:clamp(25px,3vw,38px);margin:3px 0 0;line-height:1}
+.hero-sim-label,.hero-result{background:#172942;border:1px solid #5b6d8b;border-radius:4px;color:#e1dcf3;padding:4px 6px;white-space:nowrap;font:650 10px/1.35 Consolas,monospace}
+.hero-console .hero-instruction{font-size:13px;color:#cdd6e7;margin:7px 0 8px}
+.scenario-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.scenario-picker button,.hero-steps button{border:1px solid #5a6a87;border-radius:5px;background:#17243a;color:#e5edfd}
+.scenario-picker button{min-height:33px;padding:5px 3px;font-weight:640;font-size:clamp(10px,1vw,13px);line-height:1.18;text-align:center}
+.scenario-picker button:hover{border-color:#c8deff}
+.scenario-picker button[aria-pressed=true]{border-color:var(--signal);background:var(--signal-soft);color:var(--signal);box-shadow:inset 0 -2px var(--signal)}
+.signal-route{position:relative;isolation:isolate;overflow:hidden;margin:7px 0;padding:9px 6px 7px;background:repeating-linear-gradient(90deg,#a396de12 0 1px,transparent 1px 14px),linear-gradient(135deg,#1b2440,#182737);border:1px solid #54617f;border-radius:5px}
+.signal-backdrop{position:absolute;z-index:-1;inset:-32% 0;width:100%;height:164%;object-fit:cover;object-position:50% 51%;opacity:.21;pointer-events:none}
+.hero-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;position:relative}
+.hero-steps button{position:relative;display:grid;justify-items:center;gap:2px;line-height:1.12;min-height:40px;padding:5px 2px;font-size:clamp(9px,.96vw,13px);font-weight:630}
+.hero-steps button span{display:grid;place-items:center;min-height:15px;min-width:17px;border-radius:3px;line-height:1;font:600 9px/1 Consolas,monospace;color:#d2dcec;background:#304260}
+.hero-steps button[data-signal=complete] span{color:var(--signal);background:var(--signal-soft)}
+.hero-steps button[data-signal=halted]{border-style:dashed;border-color:var(--signal)}
+.hero-steps button[data-signal=halted] span{color:var(--signal);background:var(--signal-soft)}
+.hero-steps button[data-signal=skipped],.hero-steps button[data-signal=waiting]{background:#151d30;border-style:dashed;color:#b9c2d5}
+.hero-steps button[data-signal=waiting] span,.hero-steps button[data-signal=skipped] span{background:#26354d;color:#c6d2e6}
+.hero-steps button:not(:last-child)::after{content:'';pointer-events:none;position:absolute;top:50%;left:100%;height:1px;width:6px;background:var(--signal);opacity:.6}
+.hero-steps button:hover,.hero-steps button[aria-pressed=true]{border-style:solid;color:var(--signal);border-color:var(--signal)}
+.hero-steps button[aria-pressed=true]{box-shadow:inset 0 -2px var(--signal),0 0 8px var(--signal-soft);background:#1e323e}
+.hero-readout{border-left:2px solid var(--signal);padding:6px 8px 7px;background:#0d1728;min-height:113px}
+.hero-readout-top{align-items:center}
+.hero-stage-kicker{font:650 9px/1.2 Consolas,monospace;letter-spacing:.105em;color:#bfccdf}
+.hero-result{font-size:10px;color:var(--signal);border-color:var(--signal);background:var(--signal-soft);padding:2px 5px}
+.hero-readout h3{color:#f1f5fd;font-size:clamp(15px,1.45vw,20px);margin:4px 0 2px;line-height:1.1}
+.hero-readout p{color:#cad4e4;font-size:12px;line-height:1.35;margin:2px 0 6px}
+.hero-evidence{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.hero-evidence div{min-width:0;background:#19283d;border-radius:4px;border:1px solid #3e5374;padding:3px 5px}
+.hero-evidence dt{color:#bbcae2;font:600 9px/1.2 Consolas,monospace;text-transform:uppercase}
+.hero-evidence dd{font-size:11px;line-height:1.3;margin:2px 0 0;color:#edf1fb;overflow-wrap:anywhere}
+.hero-assisted{color:#bac7df;margin:6px 0 0;font-size:10px;flex-wrap:wrap;gap:3px 8px}
+.hero-assisted a{color:#a8ffea;text-decoration:underline;text-underline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.hero-console,.hero-result,.signal-route,.hero-steps button,.scenario-picker button{transition:border-color .16s,color .16s,box-shadow .16s,background .16s}}
+@media(min-width:761px) and (max-width:1020px){.hero-console{margin-right:12px;padding-inline:10px}[data-look=hybrid] .heroText{padding-left:20px}}
+@media(max-width:760px){[data-look=hybrid] .hero{grid-template-columns:1fr;min-height:0}[data-look=hybrid] .heroText{padding:17px 14px 2px}[data-look=hybrid] .hero h1{margin:8px 0 5px;font-size:24px}[data-look=hybrid] .hero h1 em{font-size:clamp(61px,15vw,87px);padding-bottom:3px}[data-look=hybrid] .hero .lead{margin:6px 0 9px;font-size:14px}[data-look=hybrid] .hero .actions{gap:7px}.hero-console{margin:10px 9px 12px;padding:10px 8px 7px}.hero-console-head h2{font-size:24px}.hero-console .hero-instruction{font-size:12px;margin:5px 0 6px}.hero-sim-label{font-size:8px}.scenario-picker button{min-height:34px;font-size:10px}.signal-route{margin:6px 0;padding:6px 4px}.hero-steps{gap:3px}.hero-steps button{min-height:39px;font-size:9px}.hero-steps button:not(:last-child)::after{width:4px}.hero-readout{min-height:0}.hero-readout p{font-size:11px}.hero-assisted{font-size:9px}}
+
+
+/* BYTE orbital preview. Canvas renders procedural geometry on the current device only. */
+[data-look=hybrid] .hero{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+[data-look=hybrid] .heroText{padding-right:16px}
+[data-look=hybrid] .heroText .lead{max-width:46ch}
+[data-look=hybrid] .hero-console{margin-top:13px;margin-bottom:13px;padding-top:12px}
+[data-look=hybrid] .hero-console-head h2{font-size:clamp(24px,2.55vw,33px)}
+.orbit-cluster{margin:7px 0;border:1px solid #5d6a8b;border-radius:6px;overflow:hidden;background:#10182c}
+.orbit-summary,.orbit-tools{display:flex;justify-content:space-between;align-items:center;gap:5px 9px;padding:4px 7px;background:#131e33;color:#c4cfe5;font:600 9px/1.2 Consolas,monospace;letter-spacing:.04em}
+.orbit-summary{border-bottom:1px solid #3c5069}
+#orbit-state-label{color:var(--signal);white-space:nowrap}
+.orbit-viewport{position:relative;isolation:isolate;height:clamp(164px,20.7vw,261px);overflow:hidden;background:radial-gradient(ellipse at 54% 61%,#253d53 3%,#202944 52%,#10182c 91%)}
+#orbit-canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#orbit-canvas:active{cursor:grabbing}#orbit-canvas:focus-visible{outline:2px solid #a3ffe2;outline-offset:-2px}
+.orbit-tags{position:absolute;inset:0;pointer-events:none}
+.orbit-tag{position:absolute;transform:translate(-50%,-104%);white-space:nowrap;display:inline-flex;align-items:center;gap:3px;pointer-events:auto;background:#13233bef;border:1px solid #63769b;border-radius:4px;color:#f1f7ff;font:650 clamp(8px,.9vw,12px)/1 'Segoe UI',Arial,sans-serif;padding:5px;min-height:23px;box-shadow:0 2px 12px #060a1c8a}
+.orbit-tag span{color:#b4d2e9;font-family:Consolas,monospace;font-size:.83em}
+.orbit-tag[data-signal=skipped],.orbit-tag[data-signal=waiting]{color:#c0c9dc;border-style:dashed}
+.orbit-tag[data-signal=halted],.orbit-tag[aria-pressed=true],.orbit-tag:hover{color:var(--signal);border-color:var(--signal);background:var(--signal-soft)}
+.orbit-tag[aria-pressed=true] span{color:var(--signal)}
+.orbit-tag:focus-visible{outline-offset:2px;z-index:50!important}
+.orbit-tools{border-top:1px solid #3c5069}
+.orbit-controls{display:flex;gap:4px;align-items:center}
+.orbit-controls button{border:1px solid #647795;background:#1b2b45;color:#dce9f8;border-radius:4px;min-width:26px;min-height:24px;font:700 11px/1 Consolas,monospace;padding:3px 7px}
+.orbit-controls button:hover{border-color:#9dffe6;color:#b7ffe9}
+.orbit-fallback{position:absolute;top:50%;left:5%;right:5%;transform:translateY(-50%);text-align:center;margin:0;padding:15px;color:#ecf7ff;background:#172640;border:1px solid #657d9d;border-radius:6px;font-size:12px}
+.orbit-cluster.is-fallback .orbit-controls{display:none}
+[data-look=hybrid] .signal-route{margin:4px 0 6px;padding:4px 4px 5px}
+[data-look=hybrid] .signal-route .hero-steps button{min-height:33px;padding:4px 2px;font-size:10px}
+[data-look=hybrid] .signal-route .hero-steps button span{min-height:12px}
+@media(max-width:760px){[data-look=hybrid] .hero{grid-template-columns:1fr;min-height:0}[data-look=hybrid] .heroText{padding:13px 14px 2px}[data-look=hybrid] .hero h1{margin:7px 0 4px;font-size:22px}[data-look=hybrid] .hero h1 em{font-size:clamp(51px,13vw,68px)}[data-look=hybrid] .hero .lead{font-size:13px;margin:6px 0 8px}[data-look=hybrid] .hero-console{margin:7px 8px 12px;padding:8px 7px}[data-look=hybrid] .hero-console .hero-instruction{margin:4px 0 5px}[data-look=hybrid] .hero-console-head h2{font-size:23px}.orbit-viewport{height:181px}.orbit-summary,.orbit-tools{padding:4px 5px}.orbit-tag{font-size:9px;padding:4px 3px;min-height:20px}.orbit-controls button{min-height:28px}}
+@media(max-width:360px){.orbit-viewport{height:166px}.orbit-hint{max-width:104px}}
+
+[data-look=hybrid] .hero-console[data-outcome=ready]{--signal:#d0d8f0;--signal-soft:#22314c}
+[data-look=hybrid] .hero-console .hero-result{font-size:10px;border-radius:4px;color:#121b30;background:var(--signal);border-color:var(--signal)}
+[data-look=hybrid] .hero-console .hero-sim-label{font-size:9px;color:#ece8ff}
+[data-look=hybrid] .hero-console .scenario-picker button{border-radius:17px}
+[data-look=hybrid] .hero-console .scenario-picker button[aria-pressed=true]{font-weight:720}
+[data-look=hybrid] .hero-readout h3{font-size:clamp(16px,1.64vw,22px)}
+[data-look=hybrid] .hero-evidence mark{border-radius:2px;background:#4d3049;color:#ffe3ed;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px;padding:0 2px;font-weight:750}
+[data-look=hybrid] .hero-steps button .step-detail{display:block;font-size:8px;font-weight:550;color:#d8cbc9;line-height:1}
+[data-look=hybrid] .hero-steps button .step-detail[hidden]{display:none!important}
+
+</style></head>
+<body data-look="hybrid"><a class="skip" href="#content">Skip to dashboard</a><header class="mast"><div class="frame mastin"><a href="#overview" class="brand" aria-label="BYTE overview"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTkgMWgzMGw4IDh2MzBsLTggOEg5bC04LThWOVoiIGZpbGw9IiMxMDFhMjEiIHN0cm9rZT0iIzY3ZmZkYSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGRmZmUxIiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0ibTkgMTggMTUtOCAxNSA4LTE1IDh6IE05IDI1bDE1IDggMTUtOCBNOSAzMmwxNSA4IDE1LTgiLz48cGF0aCBkPSJNNDAgMzloNHY0aC00eiIgZmlsbD0iI2I2YTVmZiIvPjwvc3ZnPg==" alt="" width="34" height="34"><b>BYTE</b></a><nav aria-label="Dashboard sections"><a href="#overview">Overview</a><a href="#milestones">Milestones</a><a href="#architecture">Architecture</a><a href="#test-bench">Test bench</a><a href="#about">About</a></nav></div></header>
 <main id="content" class="frame" tabindex="-1">
 <div class="topstrip"><span><i class="tiny-square"></i> A GUIDE TO PROJECT BYTE</span><span>PROJECT SNAPSHOT <b>/</b> DEC 2026</span></div>
-<section id="overview" data-view><div class="launch-deck"><div class="hero"><div class="heroText"><p class="kicker"><span class="line"></span> 01 / MEET RAMZY</p><h1>Project <em>BYTE.</em></h1><p class="lead">Meet Ramzy, the personal assistant we’re building to ask before it acts and check the result before it says “done.”</p><div class="actions"><button class="btn bright" type="button" data-hero-play>Play the demo <b aria-hidden="true">→</b></button><a class="btn quiet" href="#milestones">Explore milestones <b aria-hidden="true">↗</b></a></div></div><section class="hero-console" id="hero-play" aria-labelledby="hero-play-title" data-outcome="verified">
-<div class="hero-console-head"><div><p class="kicker">RAMZY SIGNAL CORE</p><h2 id="hero-play-title">Try a run.</h2></div><span class="hero-sim-label">Fictional simulation</span></div>
-<p class="hero-instruction">Pick a scenario. Select a stage to see its evidence.</p>
+<section id="overview" data-view><div class="launch-deck"><div class="hero"><div class="heroText"><p class="kicker"><span class="line"></span> 01 / MEET RAMZY</p><h1>Project <em>BYTE.</em></h1><p class="lead">Meet Ramzy, the personal assistant we’re building to ask before it acts and check the result before it says “done.”</p><div class="actions"><button class="btn bright" type="button" data-hero-play>Play the demo <b aria-hidden="true">→</b></button><a class="btn quiet" href="#milestones">Explore milestones <b aria-hidden="true">↗</b></a></div></div><section class="hero-console" id="hero-play" aria-labelledby="hero-play-title" data-outcome="ready">
+<div class="hero-console-head"><div><p class="kicker">INTERACTIVE / 3D SYSTEM</p><h2 id="hero-play-title">Orbit the system.</h2></div><span class="hero-sim-label">Simulation only</span></div>
+<p class="hero-instruction">Choose a scenario, then select a node.</p>
 <div class="scenario-picker" role="group" aria-label="Choose a fictional scenario">
-<button type="button" data-scenario="approved" aria-pressed="true">Approved note</button>
+<button type="button" data-scenario="approved" aria-pressed="false">Approved note</button>
 <button type="button" data-scenario="denied" aria-pressed="false">Denied request</button>
 <button type="button" data-scenario="mismatch" aria-pressed="false">Bad read-back</button>
 </div>
+<div class="orbit-cluster" id="orbit-cluster">
+  <div class="orbit-summary"><span>BYTE / 3D SYSTEM</span><span id="orbit-state-label">Verified example</span></div>
+  <div class="orbit-viewport" id="orbit-viewport">
+    <canvas id="orbit-canvas" tabindex="0" aria-label="Interactive 3D view of the five BYTE steps. Drag or use arrow keys to orbit. Press Home to reset."></canvas>
+    <div class="orbit-tags" id="orbit-tags" aria-label="Select a 3D stage"></div>
+    <p class="orbit-fallback" id="orbit-fallback" hidden>3D rendering is unavailable here. The scenario and stage buttons below still work.</p>
+  </div>
+  <div class="orbit-tools"><span class="orbit-hint">Drag to orbit · Tap a node</span><div class="orbit-controls" aria-label="View controls"><button type="button" data-orbit="left" aria-label="Rotate left" title="Rotate left">←</button><button type="button" data-orbit="right" aria-label="Rotate right" title="Rotate right">→</button><button type="button" data-orbit="reset" aria-label="Reset viewpoint" title="Reset viewpoint">Reset</button></div></div>
+  <span id="orbit-view-status" class="sr" role="status"></span>
+</div>
 <div class="signal-route">
-<img class="signal-backdrop" src="./hybrid.svg" alt="" aria-hidden="true">
 <div class="hero-steps" role="group" aria-label="Inspect a step in the simulated task">
 <button type="button" data-hero-step="0" aria-pressed="false"><span>01</span>Request</button>
 <button type="button" data-hero-step="1" aria-pressed="false"><span>02</span>Plan</button>
 <button type="button" data-hero-step="2" aria-pressed="false"><span>03</span>Approve</button>
 <button type="button" data-hero-step="3" aria-pressed="false"><span>04</span>Act</button>
-<button type="button" data-hero-step="4" aria-pressed="true"><span>05</span>Verify</button>
+<button type="button" data-hero-step="4" aria-pressed="false"><span>05</span>Verify</button>
 </div></div>
 <div class="hero-readout">
-<div class="hero-readout-top"><span class="hero-stage-kicker" id="hero-stage-kicker">05 / VERIFY</span><strong class="hero-result" id="hero-result">Verified</strong></div>
-<h3 id="hero-stage-title">Independent check matched.</h3>
-<p id="hero-stage-copy">The simulated verifier found the right file and exact text. The worker’s claim alone wasn’t enough.</p>
-<dl class="hero-evidence" id="hero-evidence"><div><dt>Expected</dt><dd>This is a demo note.</dd></div><div><dt>Read-back</dt><dd>This is a demo note.</dd></div></dl>
+<div class="hero-readout-top"><span class="hero-stage-kicker" id="hero-stage-kicker">SYSTEM / READY</span><strong class="hero-result" id="hero-result">Ready</strong></div>
+<h3 id="hero-stage-title">Choose a scenario.</h3>
+<p id="hero-stage-copy">The model is idle. No simulated work has run.</p>
+<dl class="hero-evidence" id="hero-evidence"><div><dt>Scenario</dt><dd>Not selected</dd></div><div><dt>System</dt><dd>Waiting for input</dd></div></dl>
 </div>
-<p class="hero-assisted">Runs here only. No access to your computer.<a href="#test-bench">Full test bench <span aria-hidden="true">↗</span></a></p>
+<p class="hero-assisted"><a href="#test-bench">Full test bench <span aria-hidden="true">↗</span></a></p>
 <p id="hero-announcement" class="sr" aria-live="polite" role="status"></p>
 </section></div>
 <section class="progresspanel" aria-labelledby="progress-title">
@@ -54,4 +225,272 @@
   </article>
 </div></section>
 </main><footer class="frame"><span>BYTE <b>·</b> Project overview</span><span class="footer-notes"><span>Updated project snapshot, not live status.</span><a href="#about">About Tirth</a></span></footer>
-<dialog id="drawer" aria-labelledby="dname"><div class="drawtop"><span class="kicker">MILESTONE / DETAIL</span><button id="close" aria-label="Close details">×</button></div><div id="dcontent"></div><button class="btn dim" id="backDetail">Back to dashboard</button></dialog></body></html>
+<dialog id="drawer" aria-labelledby="dname"><div class="drawtop"><span class="kicker">MILESTONE / DETAIL</span><button id="close" aria-label="Close details">×</button></div><div id="dcontent"></div><button class="btn dim" id="backDetail">Back to dashboard</button></dialog><script>
+'use strict';
+const entries=[
+{id:'01',name:'A practice room for Ramzy',phase:'Built',kind:'Verified in demo',lane:'Foundation',blurb:'Start with practice data, not someone’s real work.',why:'How do you test an assistant without giving it real jobs first?',body:'The first version can take a small practice request in a separate environment. It uses fictional inputs so a mistake in the demo is not a mistake on real data.',proof:'An offline prototype ran with sample requests. This does not demonstrate general computer control.',gate:'Add one real task at a time, starting in an isolated practice environment.'},
+{id:'02',name:'Ask before acting',phase:'Built',kind:'Verified in demo',lane:'Permissions',blurb:'A yes for one task is not permission for the next.',why:'What if Ramzy misunderstands what you asked for?',body:'A person decides whether the proposed step is the one they want. If they say no, the workflow stops instead of finding another way to act.',proof:'The practice workflow demonstrated separate decisions for its protected steps.',gate:'Keep approval separate from the assistant that proposes the work.'},
+{id:'03',name:'Route work to the right part',phase:'Built',kind:'Verified in demo',lane:'Foundation',blurb:'Set out the job and hand it to the part built for it.',why:'Does Ramzy have to do everything itself?',body:'Ramzy coordinates the work. A separate worker attempts the supported task. A plan does not make a new or unsupported capability available.',proof:'The offline workflow handed off supported sample requests.',gate:'A successful handoff is not permission or proof that the job finished.'},
+{id:'04',name:'Tell the story of a run',phase:'Built',kind:'Verified in demo',lane:'Evidence',blurb:'See what was proposed, what was allowed and where the run stopped.',why:'Can you tell why Ramzy stopped or what it tried?',body:'The project can record decisions and outcomes for review. That trail helps explain a run without relying on the assistant’s memory.',proof:'Decision and outcome recording was tested in the offline project.',gate:'A journal explains the attempt. The result still needs a separate check.'},
+{id:'05',name:'Prove a sample result',phase:'Built',kind:'Verified in demo',lane:'Evidence',blurb:'Don’t take “done” on faith. Check the result.',why:'How would Ramzy know if it saved the wrong thing?',body:'An independent check compares the result with the expected note. A mismatch fails verification. If the result cannot be checked, the outcome is unknown.',proof:'A fictional note was verified in an offline demonstration, not in a live Windows save.',gate:'Demonstrate the same separation for one actual file in a supervised trial.'},
+{id:'VOICE',name:'Talk when you choose',phase:'Built',kind:'Verified in demo',lane:'Voice',blurb:'Push to talk; keep approval separate.',why:'Can you talk to Ramzy without leaving a microphone always listening?',body:'A push-to-talk demo recognized a short spoken request. Giving the request and deciding whether the task can proceed are different steps.',proof:'The fixed-phrase sample workflow was demonstrated.',gate:'The demo does not prove natural conversation, speaker recognition or approval by voice.'},
+{id:'GUEST',name:'Prepare the test environment',phase:'Current',kind:'Setup reported',lane:'First real task',blurb:'The isolated Windows setup reached the installer.',why:'What’s the very next check?',body:'Windows installation was reported underway in an isolated test environment. Setup completion has not been confirmed, and the live Notepad save has not run.',proof:'This is a reported setup checkpoint, not live telemetry or a successful install.',gate:'Confirm the test desktop is ready and isolated before asking for separate approval to run the pilot.'},
+{id:'PILOT',name:'One supervised Notepad save',phase:'Current',kind:'Offline tested',lane:'First real task',blurb:'Save one fictional note. Then independently check it.',why:'Can Ramzy do one real thing and prove what happened?',body:'The candidate for the pilot passed offline checks. The first live trial is intentionally small: a single fictional note in an isolated Windows environment, with someone supervising.',proof:'Offline checks passed. No completed live save or live read-back is claimed.',gate:'Finish setting up the environment, confirm isolation and obtain approval for the exact live trial. If the result is wrong or cannot be read, don’t call it verified.'},
+{id:'WEB',name:'Open one approved web page',phase:'Next',kind:'Proposed',lane:'Everyday tasks',blurb:'One destination, one permission, one result to check.',why:'What could come after the first successful save?',body:'A possible next experiment: ask Ramzy to open one approved video page, then check whether the right page opened.',proof:'Roadmap example. Ramzy has not demonstrated this browser action.',gate:'First verify the live Notepad trial. The browser experiment would not authorize general browsing or any other action.'},
+{id:'SPEECH',name:'Understand more natural speech',phase:'Later',kind:'Research',lane:'Voice',blurb:'Test speech-to-text before adding a wake phrase.',why:'Could I talk normally instead of remembering a fixed phrase?',body:'One experiment is to try local speech-to-text, such as Whisper, after the person presses to talk. A wake phrase is a separate idea and does not identify someone or approve a task.',proof:'Exploration only. No integration, accuracy or response time is claimed.',gate:'Measure accuracy and latency with consented examples, without weakening the approval step.'},
+{id:'ROUTINE',name:'Teach one repeatable routine',phase:'Later',kind:'Proposed',lane:'Everyday tasks',blurb:'Teach the steps once, read them back and keep a stop button.',why:'Could Ramzy help with a small task I repeat?',body:'A later experiment would let someone review and approve a clearly written routine before Ramzy can attempt it.',proof:'This is planned, not a capability the demo has proved.',gate:'Make the exact scope, cancellation and review controls clear before testing.'},
+{id:'MEM',name:'Memory you can review',phase:'Later',kind:'Proposed',lane:'Research',blurb:'See what’s kept, fix what’s wrong and remove what you want.',why:'What should Ramzy remember after a task?',body:'Explore a small set of owner-approved preferences, separate from temporary task context. The person should be able to read and remove saved memories.',proof:'The current demo does not prove long-term memory.',gate:'Design retention, consent and deletion behavior first.'},
+{id:'ID',name:'Recognize a consenting speaker',phase:'Later',kind:'Research',lane:'Voice',blurb:'Knowing who is speaking would not mean they approved an action.',why:'Could two people get different replies when they talk to Ramzy?',body:'An experiment could allow someone to opt in to speaker recognition and remove their enrollment later. Uncertainty would have its own response.',proof:'No speaker recognition or enrollment has been demonstrated.',gate:'Require consent and deletion controls. Never treat a voice match as authorization.'},
+{id:'COG',name:'Explore better attention and self-checks',phase:'Later',kind:'Research',lane:'Research',blurb:'Test useful ideas from cognition one at a time.',why:'What might make Ramzy better at staying on task?',body:'Explore practical ideas such as focusing on the current goal, keeping track of a short plan and checking for errors. Compare each idea to a simpler baseline.',proof:'A research direction, not a claim that Ramzy thinks like a person.',gate:'Keep only changes with a measurable benefit and no added authority.'}
+];
+const roles=[
+['01','Input','Hear the request','Typed input or push-to-talk gives Ramzy a request to consider. Speaking a request does not authorize an action.','Ask for a supported task.','Treat a spoken phrase as approval.','VOICE'],
+['02','Ramzy','Suggest a plan','Ramzy coordinates the work by describing the task and selecting a suitable worker.','Explain what it plans to do.','Approve its own plan or declare the result verified.','03'],
+['03','Person','Decide what’s allowed','The person looks at the proposed action and decides if it should proceed. Saying no stops the run.','Approve one specific step or say no.','Treat one approval as permission for everything.','02'],
+['04','Worker','Attempt the task','A separate component tries only the approved job. Whether it was successful is a different question.','Attempt the one approved job.','Add extra actions or certify its own result.','PILOT'],
+['05','Verifier','Check the actual result','A separate check compares what happened to what was expected. If the evidence is missing, the outcome stays unknown.','Report verified, failed or unknown.','Replace missing evidence with a guess or silently try again.','05'],
+['06','Journal','Show what happened','A record can show decisions and outcomes so a person can see where a run stopped.','Record a summary of the run.','Turn a worker’s claim into proof.','04']
+];
+</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const frameIds=['overview','milestones','architecture','test-bench','about'];let current='';
+function view(){const k=location.hash.slice(1);const id=frameIds.includes(k)?k:'overview';const switching=current!==''&&current!==id;current=id;all('[data-view]').forEach(x=>x.hidden=x.id!==id);all('.mast nav a').forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});const label=({overview:'Overview',milestones:'Milestones',architecture:'Architecture','test-bench':'Test bench',about:'About Tirth'})[id];document.title=label+' · BYTE';if(switching){window.scrollTo({top:0,behavior:'instant'});$('#content').focus({preventScroll:true})}}
+window.addEventListener('hashchange',view);
+const badgeClass=e=>e.kind==='Research'?'research':e.phase==='Built'?'':e.phase==='Current'?'current':'planned';
+const badge=e=>'<span class="badge '+badgeClass(e)+'">'+safe(e.kind)+'</span>';
+const phases=['All','Built','Current','Next','Later'];let filter='All',term='';
+function renderRecords(){const rows=entries.filter(e=>(filter==='All'||filter===e.phase)&&Object.values(e).join(' ').toLowerCase().includes(term));$('#filters').innerHTML=phases.map(p=>'<button data-phase="'+p+'" aria-pressed="'+(p===filter)+'">'+p+'</button>').join('');$('#count').textContent=rows.length+' OF '+entries.length+' RECORDS';$('#records').innerHTML=rows.map(e=>'<button class="record" data-entry="'+e.id+'"><span class="cap"><span class="meta">'+safe(e.id)+' / '+safe(e.phase)+'</span>'+badge(e)+'</span><h3>'+safe(e.name)+'</h3><p>'+safe(e.blurb)+'</p><span class="recordfoot">'+safe(e.lane)+'<i aria-hidden="true">↗</i></span></button>').join('')||( '<div class="empty"><b>No matching records.</b> Try a broader search or remove the status filter.<p><button class="btn dim" id="clearSearch">Clear search and filters</button></p></div>')}
+$('#query').addEventListener('input',e=>{term=e.target.value.trim().toLowerCase();renderRecords()});
+const drawer=$('#drawer');
+function detail(id){const e=entries.find(x=>x.id===id);if(!e)return;$('#dcontent').innerHTML='<div class="chips"><span class="meta">'+safe(e.id)+' / '+safe(e.phase)+'</span>'+badge(e)+'</div><h2 id="dname" class="drawtitle">'+safe(e.name)+'</h2><p class="drawq">'+safe(e.why)+'</p>'+[['What it means',e.body],['What’s been shown',e.proof],['What comes next',e.gate]].map(([t,b])=>'<div class="dblock"><p class="kicker">'+safe(t.toUpperCase())+'</p><p class="econtent">'+safe(b)+'</p></div>').join('');drawer.showModal();$('#close').focus()}
+$('#close').onclick=$('#backDetail').onclick=()=>drawer.close();
+drawer.addEventListener('click',e=>{const r=drawer.getBoundingClientRect();if(e.target===drawer&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))drawer.close()});
+let selectedRole=1;
+const stageNames=['Request','Plan','Approve','Act','Verify','Journal'];
+function renderRole(){const r=roles[selectedRole];$('#roleList').innerHTML=roles.map((row,i)=>'<button data-role="'+i+'" aria-pressed="'+(i===selectedRole)+'"><span class="node-number" aria-hidden="true">'+row[0]+'</span><span class="node-main"><strong>'+stageNames[i]+'</strong><small>'+(i===5?'Supporting record':safe(row[1]))+'</small></span><b aria-hidden="true">'+(i===5?'↳':'→')+'</b></button>').join('');$('#roleDetail').innerHTML='<p class="kicker">COMPONENT '+r[0]+' / '+safe(r[1].toUpperCase())+'</p><h2>'+safe(r[2])+'.</h2><p class="roleintro">'+safe(r[3])+'</p><div class="boundary"><div><span class="caplabel">MAY DO</span><p>'+safe(r[4])+'</p></div><div><span class="caplabel no">MUST NOT DO</span><p>'+safe(r[5])+'</p></div></div><button class="textbtn" data-entry="'+r[6]+'">Inspect related milestone <span aria-hidden="true">↗</span></button>'}
+let stage=0,ended=false,verdict='',outcome='match',events=[];
+const copy=[
+['Ready for a request','Imagine asking: “Write a note that says This is a demo note.” This example stays in your browser.'],
+['First: is this the right plan?','Ramzy proposes one note with the exact text below. Decide whether the plan matches the request. Saying no stops the run.'],
+['Next: allow this write?','You accepted the plan. Now decide whether the simulated worker can actually try the write.'],
+['Check what happened.','The simulated worker reported “done.” Choose what the independent read-back actually finds, then compare it with the request.']];
+const results={verified:['Verified.','The independently observed target and contents match the original request in this simulation.'],failed:['Failed verification.','The observed target or contents differ. The worker’s “done” message does not override the mismatch.'],unknown:['Result unknown.','No independent read-back is available. Missing evidence is not success. There is no automatic retry.'],denied:['Stopped at the gate.','A declined permission ends this run. The simulated worker did not perform the write.']};
+function benchRender(){const [heading,desc]=ended?results[verdict]:copy[stage];$('#benchrail').innerHTML=[0,1,2,3].map(i=>'<i class="'+(i<=stage?'on':'')+'"></i>').join('');let buttons='';if(ended)buttons='<button class="btn bright" data-act="reset">Try another run ↻</button>';else if(stage===0)buttons='<button class="btn bright" data-act="begin">Begin simulation →</button>';else if(stage<3)buttons='<button class="btn bright" data-act="approve">Approve this step →</button><button class="btn dim" data-act="deny">Deny and stop</button>';else buttons='<button class="btn bright" data-act="verify">Check the result →</button>';const selector=!ended&&stage===3?'<label for="outcome">Independent read-back</label><select id="outcome"><option value="match">Exact target and text</option><option value="mismatch">Wrong target or text</option><option value="missing">Read-back unavailable</option></select>':'';$('#bench').innerHTML='<div class="stepnum">'+(ended?'RUN COMPLETE · '+verdict.toUpperCase():'STEP '+(stage+1)+' OF 4')+'</div><h2>'+heading+'</h2><p class="panelcopy">'+desc+'</p>'+((!ended&&stage>0)?'<div class="sample">sample-note.txt<br>This is a demo note.</div>':'')+selector+'<div class="actions">'+buttons+'</div>';if($('#outcome'))$('#outcome').value=outcome;$('#events').innerHTML=(events.length?events:['Waiting for a fictional request.']).map(s=>'<li>'+safe(s)+'</li>').join('')}
+function benchAction(a){if(a==='reset'){stage=0;ended=false;verdict='';outcome='match';events=[]}else if(a==='begin'&&stage===0&&!ended){stage=1;events.push('Received the sample-note request.','Ramzy proposed a bounded two-gate plan.')}else if(a==='approve'&&!ended&&(stage===1||stage===2)){events.push(stage===1?'Decision 1: person accepted the plan.':'Decision 2: person approved the simulated write.');stage++;if(stage===3)events.push('Worker reported “done”; evidence still pending.')}else if(a==='deny'&&!ended&&(stage===1||stage===2)){events.push('Decision '+stage+': person said no. No write attempted.');ended=true;verdict='denied'}else if(a==='verify'&&stage===3&&!ended){outcome=$('#outcome').value;verdict=({match:'verified',mismatch:'failed',missing:'unknown'})[outcome];ended=true;events.push(({verified:'Independent read-back matched target and exact text.',failed:'Independent read-back differed from the request.',unknown:'Independent read-back could not be obtained.'})[verdict]);events.push('Final simulation result: '+verdict+'.')}benchRender()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.entry){detail(b.dataset.entry)}else if(b.dataset.phase){filter=b.dataset.phase;renderRecords();$('#filters [aria-pressed="true"]').focus({preventScroll:true})}else if(b.id==='clearSearch'){filter='All';term='';$('#query').value='';renderRecords();$('#query').focus()}else if(b.dataset.role!==undefined){selectedRole=Number(b.dataset.role);renderRole();$('#roleList [aria-pressed="true"]').focus({preventScroll:true})}else if(b.dataset.act){benchAction(b.dataset.act);$('#bench button')?.focus({preventScroll:true})}});
+document.addEventListener('change',e=>{if(e.target.id==='outcome')outcome=e.target.value});
+renderRecords();renderRole();benchRender();view();
+
+</script>
+<script>
+'use strict';
+(()=>{
+const panel=document.querySelector('#hero-play');if(!panel)return;
+const $=(selector)=>panel.querySelector(selector),buttons=[...panel.querySelectorAll('[data-hero-step]')],choices=[...panel.querySelectorAll('[data-scenario]')];
+const stageLabels=['REQUEST','PLAN','APPROVE','ACT','VERIFY'],wanted='This is a demo note.',other='This is a draft note.',note='sample-note.txt';
+const common=[
+ ['A person asks for one note.','The request is to write one fictional note. Asking does not authorize a write.',['Target',note],['Requested text',wanted]],
+ ['Ramzy proposes one write.','The plan is limited to the named note and exact text. It cannot give itself permission.',['Planned target',note],['Plan status','Awaiting a person’s decision']]
+];
+const allowed=['The person allows this step.','A fictional approval lets this exact simulated write proceed. It does not authorize another task.',['Decision','Allowed'],['Scope',note+' only']];
+const wrote=['The worker attempts the write.','The simulated worker reports an attempt. The result is not verified yet.',['Worker report','Attempted'],['Proof','Independent read-back pending']];
+const rows={
+ approved:{outcome:'verified',label:'Verified',end:4,details:[...common,allowed,wrote,['Independent check matched.','The simulated verifier found the right file and exact text. The worker’s claim alone wasn’t enough.',['Expected',wanted],['Read-back',wanted]]]},
+ denied:{outcome:'denied',label:'Request denied',end:2,details:[...common,['The person denies the request.','The simulation stops at approval. The worker can’t write anything without permission.',['Decision','Denied'],['Action taken','No write']],['This step did not run.','The request stopped at approval, so the worker did not try to write the note.',['Worker','Not started'],['Reason','Permission denied']],['There was no result to check.','Verification was skipped because no write was attempted.',['Read-back','Not run'],['Outcome','Stopped at approval']]]},
+ mismatch:{outcome:'mismatch',label:'Verification failed',end:4,details:[...common,allowed,wrote,['Independent check found a mismatch.','The worker reported an attempt, but the observed text did not match the request. The run is not verified.',['Expected',wanted],['Read-back',other]]]}
+};
+let selected='approved',stage=-1,playing=false,timer=0,ready=true;
+const readyItems=[
+ ['A person makes a request.','Requests describe the goal. They do not grant permission.'],
+ ['Ramzy proposes a plan.','A plan lists the intended task and the information needed to check it.'],
+ ['The person decides.','The worker can’t proceed unless that person grants permission.'],
+ ['The worker attempts the task.','An attempt is not proof that the result is correct.'],
+ ['A separate check verifies the result.','The verifier compares the expected and observed result.']
+];
+function stageLabel(b,shown){let l=b.querySelector('.step-detail');if(!l){l=document.createElement('small');l.className='step-detail';l.textContent='Skipped';b.append(l)}l.hidden=!shown;}
+function renderReady(announce){
+ panel.dataset.outcome='ready';choices.forEach(b=>b.setAttribute('aria-pressed','false'));buttons.forEach((b,i)=>{b.dataset.signal='waiting';b.setAttribute('aria-pressed',String(i===stage));stageLabel(b,false)});
+ $('#hero-stage-kicker').textContent=stage<0?'SYSTEM / READY':'0'+(stage+1)+' / '+stageLabels[stage];$('#hero-result').textContent='Ready';
+ $('#hero-stage-title').textContent=stage<0?'Choose a scenario.':readyItems[stage][0];$('#hero-stage-copy').textContent=stage<0?'The model is idle. No simulated work has run.':readyItems[stage][1];
+ const evidence=$('#hero-evidence');evidence.replaceChildren();[[ 'Scenario','Not selected'],['System','Waiting for input']].forEach(([key,val])=>{const box=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=key;dd.textContent=val;box.append(dt,dd);evidence.append(box)});
+ if(announce)$('#hero-announcement').textContent='Ready. '+$('#hero-stage-title').textContent;
+}
+function stop(){if(timer)clearTimeout(timer);timer=0;playing=false}
+function render(announce){
+ if(ready){renderReady(announce);return;}
+ const row=rows[selected],item=row.details[stage];
+ panel.dataset.outcome=playing?'running':row.outcome;
+ choices.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.scenario===selected)));
+ buttons.forEach((b,i)=>{b.setAttribute('aria-pressed',String(i===stage));b.dataset.signal=playing&&i>stage?'waiting':i>row.end?'skipped':i===row.end&&row.outcome!=='verified'?'halted':'complete';stageLabel(b,b.dataset.signal==='skipped');});
+ $('#hero-stage-kicker').textContent='0'+(stage+1)+' / '+stageLabels[stage];
+ $('#hero-result').textContent=playing?'Stage '+(stage+1)+' of '+(row.end+1):row.label;
+ $('#hero-stage-title').textContent=item[0];$('#hero-stage-copy').textContent=item[1];
+ const data=$('#hero-evidence');data.replaceChildren();
+ for(const [label,value] of item.slice(2)){const wrap=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;if(selected==='mismatch'&&stage===4&&!playing&&(label==='Expected'||label==='Read-back')){const word=label==='Expected'?'demo':'draft',mark=document.createElement('mark');mark.textContent=word;mark.setAttribute('aria-label',word+' (changed word)');dd.append('This is a ',mark,' note.');}else dd.textContent=value;wrap.append(dt,dd);data.append(wrap)}
+ if(announce)$('#hero-announcement').textContent=row.label+'. '+item[0];
+}
+function choose(mode){if(!Object.hasOwn(rows,mode))return;stop();ready=false;selected=mode;stage=rows[mode].end;render(true)}
+function inspect(n){if(!Number.isInteger(n)||n<0||n>=buttons.length)return;stop();stage=n;render(true)}
+function play(){
+ stop();ready=false;const row=rows[selected];const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(panel.getBoundingClientRect().bottom>window.innerHeight||panel.getBoundingClientRect().top<0)panel.scrollIntoView({block:'start',behavior:reduced?'instant':'smooth'});
+ if(reduced){stage=row.end;render(true);choices.find(b=>b.dataset.scenario===selected)?.focus({preventScroll:true});return}
+ playing=true;stage=0;render(false);
+ choices.find(b=>b.dataset.scenario===selected)?.focus({preventScroll:true});
+ function next(){if(!playing)return;if(stage>=row.end){stop();render(true);return}stage++;render(false);timer=window.setTimeout(next,385)}
+ timer=window.setTimeout(next,385);
+}
+choices.forEach(b=>b.addEventListener('click',()=>choose(b.dataset.scenario)));
+buttons.forEach(b=>b.addEventListener('click',()=>inspect(Number(b.dataset.heroStep))));
+document.querySelector('[data-hero-play]')?.addEventListener('click',play);
+for(const group of [choices,buttons])group.forEach((b,i)=>b.addEventListener('keydown',e=>{let n=e.key==='ArrowRight'||e.key==='ArrowDown'?i+1:e.key==='ArrowLeft'||e.key==='ArrowUp'?i-1:e.key==='Home'?0:e.key==='End'?group.length-1:null;if(n===null)return;e.preventDefault();const next=group[(n+group.length)%group.length];next.focus();next.click()}));
+window.addEventListener('hashchange',()=>{if(playing){stop();stage=rows[selected].end;render(false)}});
+render(false);
+})();
+
+</script>
+<script>
+'use strict';
+(()=>{
+const rig=document.getElementById('orbit-cluster'), view=document.getElementById('orbit-viewport'), canvas=document.getElementById('orbit-canvas');
+if(!rig||!view||!canvas)return;
+const tags=document.getElementById('orbit-tags'),summary=document.getElementById('orbit-state-label'),status=document.getElementById('orbit-view-status'),fallback=document.getElementById('orbit-fallback');
+const panel=document.getElementById('hero-play'),buttons=[...panel.querySelectorAll('[data-hero-step]')];
+function noCanvas(){rig.classList.add('is-fallback');canvas.hidden=true;tags.hidden=true;fallback.hidden=false;summary.textContent='Stage list available'}
+let ctx;try{ctx=canvas.getContext('2d',{alpha:true})}catch{}if(!ctx){noCanvas();return}
+canvas.addEventListener('contextlost',noCanvas);
+const labels=['Request','Plan','Approve','Act','Verify'];
+const points=[
+ [-2.23,0.12,1.45],
+ [-2.08,0.33,-1.60],
+ [0.03,0.46,-2.38],
+ [2.20,0.30,-1.39],
+ [2.06,0.12,1.59]
+];
+const soft={ready:'#bfccec',verified:'#9affdc',denied:'#ffdb92',mismatch:'#ffb3c1',running:'#cfbcff'};
+const tagButtons=labels.map((name,i)=>{
+ const b=document.createElement('button');b.className='orbit-tag';b.type='button';
+ const seq=document.createElement('span');seq.textContent='0'+(i+1);
+ b.append(seq,document.createTextNode(name));b.dataset.orbitNode=String(i);b.setAttribute('aria-label','3D stage '+(i+1)+': '+name);b.setAttribute('aria-pressed','false');
+ b.addEventListener('click',()=>pick(i));tags.append(b);return b;
+});
+const initial={yaw:0.34,pitch:0.53};
+let yaw=initial.yaw,pitch=initial.pitch,w=0,h=0,dpr=1,frame=0,hits=[],down=null;
+const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
+function pick(i){buttons[i]?.click();schedule()}
+function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+function project(v){
+ const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+ const x=v[0]*cy+v[2]*sy,z=-v[0]*sy+v[2]*cy,y=v[1]*cp-z*sp,depth=v[1]*sp+z*cp;
+ const scale=Math.min(w/7.35,h/5.12),m=scale*10.5/(10.5-depth);
+ return {x:w*.5+x*m,y:h*.5-y*m,d:depth};
+}
+function ring(rx,rz,Y,steps=64){
+ const pts=[];for(let i=0;i<=steps;i++){const a=i*2*Math.PI/steps;pts.push([rx*Math.cos(a),Y,rz*Math.sin(a)])}return pts;
+}
+function line(v3,color,opacity=1,width=1,dash=[]){
+ const pts=v3.map(project);ctx.beginPath();pts.forEach((x,i)=>i?ctx.lineTo(x.x,x.y):ctx.moveTo(x.x,x.y));ctx.lineWidth=width;ctx.setLineDash(dash);ctx.globalAlpha=opacity;ctx.strokeStyle=color;ctx.stroke();ctx.globalAlpha=1;ctx.setLineDash([]);
+}
+function poly(pts,fill,stroke,alpha=1){
+ ctx.beginPath();pts.forEach((q,i)=>i?ctx.lineTo(q.x,q.y):ctx.moveTo(q.x,q.y));ctx.closePath();ctx.globalAlpha=alpha;
+ if(fill){ctx.fillStyle=fill;ctx.fill()}
+ if(stroke){ctx.lineWidth=1;ctx.strokeStyle=stroke;ctx.stroke()}
+ ctx.globalAlpha=1;
+}
+function mix(color,t){const v=Number.parseInt(color.slice(1),16);const x=[(v>>16)&255,(v>>8)&255,v&255],base=[15,25,45];return 'rgb('+x.map((a,i)=>Math.round(base[i]+(a-base[i])*t)).join(',')+')'}
+function prism(faces,loc,foot,thick,accent,bright=0){
+ const [cx,cy,cz]=loc,top=foot.map(([x,z])=>[cx+x,cy+thick/2,cz+z]),bottom=foot.map(([x,z])=>[cx+x,cy-thick/2,cz+z]);
+ const push=(vertices,fill,edge)=>{const pts=vertices.map(project);faces.push({pts,fill,edge,z:pts.reduce((s,q)=>s+q.d,0)/pts.length})};
+ push(bottom,mix(accent,.08),mix(accent,.34));
+ for(let i=0;i<foot.length;i++){const j=(i+1)%foot.length;push([top[i],top[j],bottom[j],bottom[i]],mix(accent,.12+bright*.10+(i%3)*.04),mix(accent,.38+bright*.28))}
+ push(top,mix(accent,.24+bright*.21),mix(accent,.64+bright*.34));
+ return top;
+}
+function rectangle(x,z){return [[-x,-z],[x,-z],[x,z],[-x,z]]}
+function octagon(radius){return Array.from({length:8},(_,i)=>{const theta=(i+.5)*Math.PI/4;return [Math.cos(theta)*radius,Math.sin(theta)*radius]})}
+function inside(q,xy){let yes=false;for(let i=0,j=xy.length-1;i<xy.length;j=i++){const a=xy[i],b=xy[j];if(((a.y>q.y)!==(b.y>q.y))&&q.x<(b.x-a.x)*(q.y-a.y)/(b.y-a.y)+a.x)yes=!yes}return yes}
+function draw(){
+ if(rig.classList.contains('is-fallback'))return;
+ const r=view.getBoundingClientRect();if(r.width<2||r.height<2)return;
+ w=r.width;h=r.height;dpr=Math.min(2,window.devicePixelRatio||1);
+ const bw=Math.round(w*dpr),bh=Math.round(h*dpr);
+ if(canvas.width!==bw||canvas.height!==bh){canvas.width=bw;canvas.height=bh}
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+ canvas.dataset.yaw=yaw.toFixed(3);canvas.dataset.pitch=pitch.toFixed(3);
+ const outcome=panel.dataset.outcome||'verified',accent=soft[outcome]||soft.verified,result=document.getElementById('hero-result').textContent;
+ summary.textContent=outcome==='ready'||outcome==='running'?result:result+' · example';
+ for(let z=-3.8;z<=3.9;z+=.48)line([[-3.9,-.35,z],[3.9,-.35,z]],'#88bbcd',.16,.65);
+ for(let x=-3.9;x<=3.9;x+=.48)line([[x,-.35,-3.8],[x,-.35,3.85]],'#88bbcd',.16,.65);
+ line(ring(3.32,2.96,-.28),'#b9aeff',.42,.85,[4,7]);
+ line(ring(2.80,2.54,-.25),'#88ddda',.34,.8);
+ line(ring(1.29,1.12,-.19),'#d6bdff',.51,.8,[3,4]);
+ const stages=buttons.map((b,i)=>({index:i,selected:b.getAttribute('aria-pressed')==='true',signal:b.dataset.signal||'complete'}));
+ for(let i=0;i<points.length;i++){
+  const [x,y,z]=points[i],node=stages[i],quiet=node.signal==='skipped'||node.signal==='waiting';
+  line([[0,-.24,0],[.60*x,-.24,0],[.76*x,-.24,.38*z],[x,-.24,z],[x,y-.11,z]],quiet?'#63728e':accent,quiet?.34:node.selected?.79:.47,node.selected?1.5:1,quiet?[3,4]:[]);
+  if(i>0){
+   const [px,,pz]=points[i-1],route=[ [px,-.23,pz],[(px+x)*.55,-.23,(pz+z)*.55],[x,-.23,z] ];
+   line(route,quiet?'#8792a9':accent,quiet?.26:.51,1,quiet?[3,4]:[]);
+  }
+ }
+ const faces=[];
+ prism(faces,[0,-.17,0],rectangle(1.13,.91),.18,'#9f9cea',.10);
+ prism(faces,[0,.04,0],rectangle(.98,.78),.23,'#8bbde7',.22);
+ prism(faces,[0,.30,0],rectangle(.81,.65),.24,accent,.42);
+ prism(faces,[0,.47,0],rectangle(.55,.44),.12,accent,.64);
+ prism(faces,[0,.57,0],rectangle(.36,.27),.08,accent,.80);
+ hits=points.map((pt,i)=>{
+  const item=stages[i],quiet=item.signal==='skipped'||item.signal==='waiting',color=quiet?'#8795b5':item.signal==='halted'?accent:accent;
+  const top=prism(faces,pt,octagon(item.selected?.44:.39),.22,color,quiet?0:item.selected?.84:.35);
+  const c=project([pt[0],pt[1]+.11,pt[2]]);return {i,points:top.map(project),c,depth:c.d,selected:item.selected,signal:item.signal,color};
+ });
+ faces.sort((a,b)=>a.z-b.z).forEach(f=>poly(f.pts,f.fill,f.edge));
+ for(const k of [-.60,-.39,-.19,.19,.39,.60]){
+  line([[k,.424,-.67],[k,.424,-.50]],accent,.59,.8);
+  line([[k,.424,.50],[k,.424,.67]],accent,.59,.8);
+ }
+ line([[-.29,.615,0],[0,.615,-.19],[.29,.615,0],[0,.615,.19],[-.29,.615,0]],'#effff9',.82,1);
+ hits.sort((a,b)=>a.depth-b.depth).forEach(hit=>{
+  const q=hit.c, quiet=hit.signal==='skipped'||hit.signal==='waiting';
+  ctx.beginPath();ctx.arc(q.x,q.y,hit.selected?3.3:2.35,0,Math.PI*2);ctx.fillStyle=quiet?'#95a0b6':hit.color;ctx.fill();
+  const b=tagButtons[hit.i];b.style.left=clamp(q.x,30,w-31)+'px';b.style.top=clamp(q.y-6,24,h-5)+'px';b.style.zIndex=String(12+Math.round(hit.depth*2)+(hit.selected?12:0));b.dataset.signal=hit.signal;b.dataset.hitX=String(q.x);b.dataset.hitY=String(q.y);b.setAttribute('aria-pressed',String(hit.selected));
+ });
+}
+function orbit(dx,dy,announce=false){
+ yaw+=dx;pitch=clamp(pitch+dy,.20,1.10);schedule();
+ if(announce)status.textContent='View rotated.';
+}
+function reset(){yaw=initial.yaw;pitch=initial.pitch;schedule();status.textContent='View reset.'}
+rig.querySelectorAll('[data-orbit]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.orbit==='left')orbit(-.30,0,true);if(b.dataset.orbit==='right')orbit(.30,0,true);if(b.dataset.orbit==='reset')reset()}));
+canvas.addEventListener('keydown',e=>{
+ const doIt={ArrowLeft:()=>orbit(-.24,0,true),ArrowRight:()=>orbit(.24,0,true),ArrowUp:()=>orbit(0,.16,true),ArrowDown:()=>orbit(0,-.16,true),Home:reset}[e.key];
+ if(doIt){e.preventDefault();doIt()}
+});
+canvas.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;down={id:e.pointerId,x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,dragged:false};canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointermove',e=>{
+ if(!down||down.id!==e.pointerId)return;
+ if(Math.hypot(e.clientX-down.startX,e.clientY-down.startY)>5)down.dragged=true;
+ if(down.dragged)orbit((e.clientX-down.x)*.0105,(e.clientY-down.y)*.008);
+ down.x=e.clientX;down.y=e.clientY;
+});
+canvas.addEventListener('pointerup',e=>{
+ if(!down||down.id!==e.pointerId)return;const work=down;down=null;
+ if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId);
+ if(work.dragged){status.textContent='View orbited.';return}
+ const r=canvas.getBoundingClientRect(),local={x:e.clientX-r.left,y:e.clientY-r.top};
+ const mesh=hits.slice().reverse().find(h=>inside(local,h.points));
+ const close=hits.map(h=>({i:h.i,dist:Math.hypot(local.x-h.c.x,local.y-h.c.y)})).sort((a,b)=>a.dist-b.dist)[0];
+ if(mesh)pick(mesh.i);else if(close&&close.dist<13)pick(close.i);
+});
+canvas.addEventListener('pointercancel',()=>{down=null});
+if(typeof ResizeObserver==='function')new ResizeObserver(schedule).observe(view);else window.addEventListener('resize',schedule,{passive:true});
+const change=new MutationObserver(schedule);
+change.observe(panel,{attributes:true,attributeFilter:['data-outcome']});buttons.forEach(b=>change.observe(b,{attributes:true,attributeFilter:['data-signal','aria-pressed']}));
+document.querySelectorAll('a[href="#overview"]').forEach(a=>a.addEventListener('click',schedule));
+window.addEventListener('hashchange',schedule);schedule();
+})();
+
+</script></body></html>
